@@ -13,7 +13,7 @@ jobs:
     steps:
     - uses: actions/checkout@v3.3.0
     - uses: coursier/cache-action@v6
-    - uses: laughedelic/coursier-setup@v1
+    - uses: laughedelic/coursier-setup@v3
       with:
         jvm: 8
         apps: sbt-launcher
@@ -27,7 +27,7 @@ jobs:
     steps:
     - uses: actions/checkout@v3.3.0
     - uses: coursier/cache-action@v6
-    - uses: laughedelic/coursier-setup@v1
+    - uses: laughedelic/coursier-setup@v3
       with:
         jvm: 8
         apps: sbt-launcher
